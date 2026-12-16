@@ -4,9 +4,15 @@
 
 A rainy night, a walnut workbench and 56 perfumery materials. Use the pipette, record a formula, then name and bottle your blend.
 
-[Open the previous v4.2 release](https://hmjzhhhh-bit.github.io/vesper/v4.2.html)
+[Play v4.3](https://hmjzhhhh-bit.github.io/vesper/v4.3.html) · [Play v4.2](https://hmjzhhhh-bit.github.io/vesper/v4.2.html)
 
-## New in v4.3
+## New in v4.3.1
+
+Double-click the frosted sample bottle by the window or choose **Bench tools and quality → Sample bottle**. Drag to turn the bottle and scroll to zoom. **Esc** returns to the bench. A single click opens the A/B study or the formula library during a commission.
+
+The paper label shows the reference sample during a paired experiment. Otherwise it follows the active fragrance, or the First sketch study on an empty bench.
+
+## Also in v4.3
 
 - Double-click a bottle or choose **Inspect** from a search result. Drag to turn it and scroll to zoom.
 - Start with liquid in the beaker. For a quick demonstration, use **Formulas → First sketch → Load blend** on an empty bench. Click the powder jar beside the stirrer, then **Scoop & add**. Move the **Stirrer** slider or drag the dial at the bench. The mica effect is a temporary visual study and does not change the formula or carry over to bottled blends.
@@ -23,7 +29,7 @@ Use a browser with WebGL 2 for the 3D view. No sign-in is required. Trials and c
 
 This is a creative simulation. Its scent predictions and fluid properties are illustrative.
 
-## Web edition · v4.3
+## Web edition · v4.3.1
 
-The game is self-contained in `index.html`, including its assets and third-party notices. The public site runs on GitHub Pages from the root of `main`. To roll back, copy `v4.2.html` to `index.html` and commit.
+The game is self-contained in `index.html`, including its assets and third-party notices. The public site runs on GitHub Pages from the root of `main`. To roll back, copy `v4.3.html` or `v4.2.html` to `index.html` and commit.
 

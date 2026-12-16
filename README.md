@@ -4,6 +4,14 @@
 
 A rainy night, a walnut workbench and 56 perfumery materials. Use the pipette, record a formula, then name and bottle your blend.
 
+[Open the previous v4.2 release](https://hmjzhhhh-bit.github.io/vesper/v4.2.html)
+
+## New in v4.3
+
+- Double-click a bottle or choose **Inspect** from a search result. Drag to turn it and scroll to zoom.
+- Start with liquid in the beaker. For a quick demonstration, use **Formulas → First sketch → Load blend** on an empty bench. Click the powder jar beside the stirrer, then **Scoop & add**. Move the **Stirrer** slider or drag the dial at the bench. The mica effect is a temporary visual study and does not change the formula or carry over to bottled blends.
+- Open **Bench tools and quality** beside the speaker for close views of the scent strips, pearl powder and stirrer. Choose Balanced, High or Ultra.
+
 ## At the bench
 
 - Click a bottle or press **/** to search by name, number, botanical name or note. Try **茉莉**, **Jasmine** or **019**.
@@ -15,6 +23,7 @@ Use a browser with WebGL 2 for the 3D view. No sign-in is required. Trials and c
 
 This is a creative simulation. Its scent predictions and fluid properties are illustrative.
 
-## Web edition · v4.2
+## Web edition · v4.3
 
-The game is self-contained in `index.html`, including its assets and third-party notices. The public site runs on GitHub Pages from the root of `main`.
+The game is self-contained in `index.html`, including its assets and third-party notices. The public site runs on GitHub Pages from the root of `main`. To roll back, copy `v4.2.html` to `index.html` and commit.
+

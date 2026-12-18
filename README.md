@@ -4,9 +4,17 @@
 
 A rainy night, a walnut workbench and 56 perfumery materials. Use the pipette, record a formula, then name and bottle your blend.
 
-[Play v4.3](https://hmjzhhhh-bit.github.io/vesper/v4.3.html) · [Play v4.2](https://hmjzhhhh-bit.github.io/vesper/v4.2.html)
+[Play v4.3.1](https://hmjzhhhh-bit.github.io/vesper/v4.3.1.html) · [Play v4.3](https://hmjzhhhh-bit.github.io/vesper/v4.3.html) · [Play v4.2](https://hmjzhhhh-bit.github.io/vesper/v4.2.html)
 
-## New in v4.3.1
+## New in v4.3.2
+
+The bottles in **Collection** and **Save blend** now share the sample bottle’s frosted glass and glossy black cap. The color you choose belongs to the liquid inside. Each label carries your perfume’s name, batch mass and fragrance concentration.
+
+Choose a bottle to edit it. Drag the preview to turn it, or focus it and use the arrow keys. Press Home to face the label forward. Use **Save changes** to put the edited bottle back on the shelf.
+
+Existing bottles keep their names, hues, notes and formulas in the same browser profile on this site.
+
+## Also in v4.3.1
 
 Double-click the frosted sample bottle by the window or choose **Bench tools and quality → Sample bottle**. Drag to turn the bottle and scroll to zoom. **Esc** returns to the bench. A single click opens the A/B study or the formula library during a commission.
 
@@ -29,7 +37,7 @@ Use a browser with WebGL 2 for the 3D view. No sign-in is required. Trials and c
 
 This is a creative simulation. Its scent predictions and fluid properties are illustrative.
 
-## Web edition · v4.3.1
+## Web edition · v4.3.2
 
-The game is self-contained in `index.html`, including its assets and third-party notices. The public site runs on GitHub Pages from the root of `main`. To roll back, copy `v4.3.html` or `v4.2.html` to `index.html` and commit.
+The game is self-contained in `index.html`, including its assets and third-party notices. The public site runs on GitHub Pages from the root of `main`. To roll back, copy `v4.3.1.html`, `v4.3.html` or `v4.2.html` to `index.html` and commit.
 

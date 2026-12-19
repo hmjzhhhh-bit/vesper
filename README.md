@@ -4,9 +4,18 @@
 
 A rainy night, a walnut workbench and 56 perfumery materials. Use the pipette, record a formula, then name and bottle your blend.
 
-[Play v4.3.1](https://hmjzhhhh-bit.github.io/vesper/v4.3.1.html) · [Play v4.3](https://hmjzhhhh-bit.github.io/vesper/v4.3.html) · [Play v4.2](https://hmjzhhhh-bit.github.io/vesper/v4.2.html)
+[Play v4.3.2](https://hmjzhhhh-bit.github.io/vesper/v4.3.2.html) · [Play v4.3.1](https://hmjzhhhh-bit.github.io/vesper/v4.3.1.html) · [Play v4.3](https://hmjzhhhh-bit.github.io/vesper/v4.3.html) · [Play v4.2](https://hmjzhhhh-bit.github.io/vesper/v4.2.html)
 
-## New in v4.3.2
+## New in v4.4
+
+- Try a drop of Bergamot, then Lotus. Look for the first trace of colour where each drop lands. The camera moves closer for an aromatic addition. Drag the view or press **Esc** to leave the close-up.
+- Turn the stirrer dial to draw the colours into a spiral. Let the solution rest and watch the movement subside. Solvents alone make ripples without a scent trail.
+- Choose **Test scent → Play drydown**. Follow four simulated hours in twenty seconds. Pause or drag the time slider. Each ribbon represents a scent family. Faster notes lift higher, while slower ones linger close to the paper.
+- For an A/B study, load **River breeze** and compare it with **First sketch**. Try the two-hour mark. Open **Family breakdown** for the numbers and **Log comparison** for a journal entry.
+
+The colours and trails are visual interpretations of the formula. They have no effect on its composition, the colour chosen for a finished bottle or your saved blends. System reduced motion disables the automatic close-up and idle animation. Time playback starts only when you select it.
+
+## Also in v4.3.2
 
 The bottles in **Collection** and **Save blend** now share the sample bottle’s frosted glass and glossy black cap. The color you choose belongs to the liquid inside. Each label carries your perfume’s name, batch mass and fragrance concentration.
 
@@ -37,7 +46,7 @@ Use a browser with WebGL 2 for the 3D view. No sign-in is required. Trials and c
 
 This is a creative simulation. Its scent predictions and fluid properties are illustrative.
 
-## Web edition · v4.3.2
+## Web edition · v4.4
 
-The game is self-contained in `index.html`, including its assets and third-party notices. The public site runs on GitHub Pages from the root of `main`. To roll back, copy `v4.3.1.html`, `v4.3.html` or `v4.2.html` to `index.html` and commit.
+The game is self-contained in `index.html`, including its assets and third-party notices. The public site runs on GitHub Pages from the root of `main`. To roll back, copy `v4.3.2.html`, `v4.3.1.html`, `v4.3.html` or `v4.2.html` to `index.html` and commit.
 
